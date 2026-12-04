@@ -94,6 +94,21 @@ File:    bo3-pack-1.5.zip
 SHA-256: bdacba32324ed728f31e969cfa1eb14f4942016224e3b6983b54e590084968d5
 ```
 
+## The system packs (all free)
+
+The other five packs install the same way: download the zip,
+unzip it onto a USB stick — the pack folder and the `verified.txt`
+file sit at the stick's root — then open Torbinal's Install Packs
+menu and pick it from the Autoscan list.
+
+```
+saves-pack-1.2.4.zip   feeb491fe83c28bdfa00a2c4d7b2e9d22a3de3b6567b3dd346936a1d5b5297d2
+senses-pack-1.4.zip    249df9f9943f44a73a9f931b730f022e44768f3fd8d32b3da48f70da67066257
+fetch-pack-1.5.zip     eef161d22d949da80bbca9ea4bf7e30f6657d14a512d6bb21550f8d9087f9056
+lua-pack-1.0.zip       43ea84f2ef8d24636262184f949c5253baec98dfe4223d6e97a74eedc9aa35eb
+snap-pack-1.2.zip      ebf7ebcfc2caac1dd8a69bc12c97e6acad40dfc3a8bd028398a3eb719fe7a2bb
+```
+
 ## A note on plugins
 
 Use a plugin only on its own game. A plugin built for one game can
