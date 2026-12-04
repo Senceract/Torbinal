@@ -33,7 +33,8 @@ with V1:
 - **bo3 pack 1.5** — the debut pack, free. It carries the recipe
   that lets Torbinal inject a BO3 mod menu, plus `switch` to pick
   your menu. Proven swapping menus mid-session, in Zombies,
-  Campaign, and Multiplayer. Ships without SubVersion.
+  Campaign, and Multiplayer. Ships without menus — the pack
+  delivers any .gscc menu you add to the shelf yourself.
 - **saves 1.2.4** — back up and restore your game saves. A restore
   asks first: it tells you what will be overwritten, then you press
   Enter again to go ahead — anything else stops it, and a safety
