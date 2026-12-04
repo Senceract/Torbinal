@@ -107,7 +107,8 @@ being built as a pack and will come as a free update after release.
 
 ## Support and tips
 
-- Questions and bug reports: **The Jade Palace** on Discord.
+- Questions and bug reports: **The Jade Palace** on Discord —
+  https://discord.gg/sd4RdBEyU6
 - If Torbinal saves you time, tips go to **ko-fi.com/po_panda**.
 
 Torbinal is free, and it stays free. Packs for games that need
