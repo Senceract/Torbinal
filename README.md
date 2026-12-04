@@ -60,15 +60,6 @@ The pack format is open: anyone can build one.
   your installed packs against the newest verified versions and
   swaps in newer ones safely.
 
-## Tested games
-
-The in-game terminal is tested drawing over menus and gameplay in:
-
-- Black Ops III
-- Middle-earth: Shadow of War
-- Titanfall 2
-- Elden Ring Nightreign
-
 ## What it runs on
 
 - A PS4 on firmware **14.02 or below**, jailbroken with **GoldHEN**.
