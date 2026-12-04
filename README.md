@@ -120,6 +120,16 @@ plugin's line fixes it, and Torbinal keeps backups you can revert to.
 Lifeguard, a rescue tool for frozen games, is not in V1. It is
 being built as a pack and will come as a free update after release.
 
+## Found a bug?
+
+Report it in **The Jade Palace** on Discord:
+https://discord.gg/sd4RdBEyU6
+
+Bug reports are how fixes get into updates. If something breaks,
+post it in the server's #report-a-bug channel and tell us what game
+you were in and what you were doing when it happened. Every report
+goes on the fix list for the next update.
+
 ## Support and tips
 
 - Questions and bug reports: **The Jade Palace** on Discord —
