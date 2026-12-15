@@ -4,6 +4,8 @@ A real terminal for your jailbroken PS4. Free.
 
 Developed by Po.
 
+Designed and directed by Po. Built with AI assistance, tested on real hardware.
+
 Torbinal puts a working terminal on the console itself — on the dashboard and inside your games. Type commands, work with files, manage packs, back up your saves, and run Lua scripts, all without leaving the couch.
 
 ## What it does
