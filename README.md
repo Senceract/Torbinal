@@ -37,21 +37,21 @@ The pack format is open: anyone can build one.
 
 ## What it runs on
 
-- A PS4 on firmware **14.02 or below**, jailbroken with **GoldHEN**.
-- There is no jailbreak for firmware 14.04. Do not update to it.
+- Tested on a PS4 on firmware **14.02**, jailbroken with **GoldHEN**. Expected to run on other GoldHEN firmwares — reports welcome.
+- Do not update your firmware for Torbinal. Updating can cost you your jailbreak.
 - Install through the dashboard **Package Installer** from a USB stick.
 
 ## Install
 
-1. Download `IV0000-TORB00001_00-TORBINAL00000000.pkg` below.
+1. Download `torbinal_v13_R.pkg` from the latest release below.
 2. Check its SHA-256 against the one published on this release page before you install it. If the hash does not match, do not install it.
 3. Put it on a USB stick, plug it into the PS4, and install it from the dashboard Package Installer.
 4. Open Torbinal from the home screen and type `help`.
 
 ```
-File:    IV0000-TORB00001_00-TORBINAL00000000.pkg
+File:    torbinal_v13_R.pkg
 Size:    6,619,136 bytes
-SHA-256: 04c9f972c97131ec557f8b9cb5acfa0b4dabc62be3ac9e4d1d5592bd51086b26
+SHA-256: a780cab6dbb1fab8b1528534280d3746446858a4312c2183e10b3ee3a7ecdb87
 ```
 
 ## The bo3 pack (free debut pack)
@@ -60,7 +60,7 @@ The bo3 pack ships free with Torbinal. Download it alongside Torbinal, unzip it 
 
 ```
 File:    bo3-pack-1.6.zip
-SHA-256: 78727dd5fac5349e06ebf520aeda9aa2af8a62f0fae9d1819c8603d93bcdb117
+SHA-256: 4f441868571e57fd6e2254f78e1257867ec265451946f8d9ed4fd52a01572563
 ```
 
 ## The system packs (all free)
@@ -68,11 +68,20 @@ SHA-256: 78727dd5fac5349e06ebf520aeda9aa2af8a62f0fae9d1819c8603d93bcdb117
 The other five packs install the same way: download the zip, unzip it onto a USB stick — the pack folder and the `verified.txt` file sit at the stick's root — then open Torbinal's Install Packs menu and pick it from the Autoscan list.
 
 ```
-saves-pack-1.2.4.zip   feeb491fe83c28bdfa00a2c4d7b2e9d22a3de3b6567b3dd346936a1d5b5297d2
-senses-pack-1.4.zip    249df9f9943f44a73a9f931b730f022e44768f3fd8d32b3da48f70da67066257
-fetch-pack-1.5.zip     eef161d22d949da80bbca9ea4bf7e30f6657d14a512d6bb21550f8d9087f9056
-lua-pack-1.2.zip       50794dc8dd4a38ed4f0db6c289104c14e2db6cd110c5b4c61ec57fb2822ccf5c
-snap-pack-1.2.zip      ebf7ebcfc2caac1dd8a69bc12c97e6acad40dfc3a8bd028398a3eb719fe7a2bb
+saves-pack-1.2.4.zip   4bf0a734bf5332e13a8ef066bf879fc7018b456771b9d82da10ecb7b3d23f401
+senses-pack-1.4.zip    ce9e0bfa1cc313c8ee95acbdf958fce38826bee0ce7f0a7c7511a7e617ff0457
+fetch-pack-1.5.zip     acf5c4f324842123df913a047ddc90fd5bdae07ec5fccc7d9258d78675c19b25
+lua-pack-1.2.zip       5fbc11fb64e5425ec5eed53053da1f5d27f709921217401857cae7ce0af4725d
+snap-pack-1.2.zip      ba909905161fd5d84fd1ed51ce302744ac22bd3ebf133725e33daacf8bbb8365
+```
+
+## The music pack (free with V1.3)
+
+Play your own MP3s in-game from any folder on the console or USB. No internet, no streaming service. Download `music-pack-1.1.2.zip`, unzip it, put its `music` folder in `/data/torbinal/packs/`, relaunch your game, and type `packs`.
+
+```
+File:    music-pack-1.1.2.zip
+SHA-256: 554c65a6a4c41272585ed458266778c11d7d5532273d100112b6ee4354d12a4f
 ```
 
 ## A note on plugins
